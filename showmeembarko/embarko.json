@@ -1,0 +1,12 @@
+{
+  "$schema": "https://embarko.ai/schema/embarko.json",
+  "appId": "cmwvltl5m0huifpff108fcot1",
+  "schedules": [
+    {
+      "cron": "*/15 * * * *",
+      "path": "/tasks/refresh",
+      "timezone": "Asia/Kolkata",
+      "name": "refresh challenge data"
+    }
+  ]
+}

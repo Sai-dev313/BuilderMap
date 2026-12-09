@@ -1,0 +1,403 @@
+# regex on normalized college text | canonical name | place
+# place: "City" | "City, State" | "lat,lng,State-or-Country" | "-" (never place) | "~" (only the submitter's typed city)
+# First match wins: keep specific patterns above general ones.
+
+# ---- junk / not a college ----
+^(college|school|na|n a|none|nil|no|kv|sit|ips|dps|msu|iit|kit|iet|anna university student|college student|student|nothing|abc|xyz|test|home|private|self|ok|yes)$ | - | -
+^(indore|mumbai|pune|delhi|bhopal|chennai|hyderabad|bangalore|bengaluru|kolkata|jaipur)$ | - | -
+ignou|indira gandhi national open|national institute of open schooling|\bnios\b|miva open|vedantu|bosscoder|institute of chartered accountants | - | -
+^delhi public school|^dps\b|ryan international|narayana junior|sri chaitanya|holy cross|vaishnav college|st mary s high|govt h s school|st gregorios|aes junior|kkp engineering|colonels academy|^cuet$|^gcet$|tirumala engineering|jain heritage|techno bengal|vision institute of technology|rgpvca|cca school|gurunanak institute of technology|mirai school|savpm | ~ | ~
+
+# ---- Punjab / Haryana / HP / Chandigarh ----
+\blpu\b|^lovely | Lovely Professional University | Phagwara
+chandigarh university|^cu mohali | Chandigarh University | 30.7700,76.5760,Punjab
+cgc university|\bcgc\b | CGC University | 30.6800,76.6000,Punjab
+chitkara | Chitkara University | Rajpura
+thapar | Thapar Institute of Engineering and Technology | Patiala
+guru nanak dev university | Guru Nanak Dev University | Amritsar
+amritsar group of colleges | Amritsar Group of Colleges | Amritsar
+nit jalandhar | NIT Jalandhar | Jalandhar
+national institute of technology kurukshetra|nit kurukshetra | NIT Kurukshetra | 29.9457,76.8160,Haryana
+maharishi markandeshwar|\bmmdu\b | Maharishi Markandeshwar University | 30.2650,77.0470,Haryana
+panipat institute | Panipat Institute of Engineering and Technology | Panipat
+gurugram university | Gurugram University | Gurgaon
+k ?r mangalam | K.R. Mangalam University | Gurgaon
+gd goenka | GD Goenka University | Gurgaon
+rishihood | Rishihood University | Sonipat
+newton school of technology | Newton School of Technology | Sonipat
+nit hamirpur | NIT Hamirpur | 31.7080,76.5270,Himachal Pradesh
+
+# ---- Delhi NCR ----
+delhi university|^du$|university of delhi | University of Delhi | Delhi
+delhi technological university|\bdtu\b | Delhi Technological University | Delhi
+\bnsut\b|netaji subhas university of technology | Netaji Subhas University of Technology | Delhi
+guru gobind singh indraprastha|\bggsipu\b|\bipu\b | GGSIP University | Delhi
+maharaja surajmal | Maharaja Surajmal Institute of Technology | Delhi
+maharaja agrasen institute | Maharaja Agrasen Institute of Technology | Delhi
+bhagwan parshuram | Bhagwan Parshuram Institute of Technology | Delhi
+adgips|akhilesh das gupta | Dr. Akhilesh Das Gupta Institute | Delhi
+jawaharlal nehru university|^jnu$ | Jawaharlal Nehru University | Delhi
+spa delhi | School of Planning and Architecture | Delhi
+hindu college | Hindu College | Delhi
+salwan | Salwan Boys Senior Secondary School | Delhi
+iit delhi | IIT Delhi | Delhi
+amity university lucknow | Amity University Lucknow | Lucknow
+amity university chhattisgarh | Amity University Chhattisgarh | Raipur
+amity | Amity University | Noida
+jaypee institute of information|\bjiit\b | Jaypee Institute of Information Technology | Noida
+jss university|jss academy | JSS University Noida | Noida
+noida institute of engineering|\bniet\b | Noida Institute of Engineering and Technology | Greater Noida
+noida international university | Noida International University | Greater Noida
+bennett university | Bennett University | Greater Noida
+sharda university agra | Sharda University Agra | Agra
+sharda university | Sharda University | Greater Noida
+galgotias college | Galgotias College of Engineering and Technology | Greater Noida
+galgotias | Galgotias University | Greater Noida
+g ?l bajaj | GL Bajaj Institute of Technology and Management | Greater Noida
+kcc institute | KCC Institute of Technology and Management | Greater Noida
+iilm | IILM University | Greater Noida
+dronacharya | Dronacharya Group of Institutions | Greater Noida
+i ?t ?s engineering college | ITS Engineering College | Greater Noida
+abesit | ABESIT | Ghaziabad
+abes | ABES Engineering College | Ghaziabad
+ajay kumar garg|\bakgec\b | Ajay Kumar Garg Engineering College | Ghaziabad
+kiet | KIET Group of Institutions | Ghaziabad
+
+# ---- Uttar Pradesh / Uttarakhand ----
+aktu|apj abdul kalam technical university|abdul kalam technical university | AKTU | Lucknow
+lucknow university|university of lucknow | University of Lucknow | Lucknow
+integral university | Integral University | Lucknow
+babu banarasi das | Babu Banarasi Das University | Lucknow
+sr institute of management | SR Institute of Management and Technology | Lucknow
+csjmu|chhatrapati shahu ji maharaj | CSJM University | Kanpur
+pranveer singh|\bpsit\b | Pranveer Singh Institute of Technology | Kanpur
+maharana pratap | Maharana Pratap Engineering College | Kanpur
+iit kanpur|indian institute of technology kanpur | IIT Kanpur | Kanpur
+gla university | GLA University | Mathura
+dayalbagh | Dayalbagh Educational Institute | Agra
+madan mohan malaviya | Madan Mohan Malaviya University of Technology | Gorakhpur
+invertis | Invertis University | Bareilly
+graphic era hill university haldwani | Graphic Era Hill University | Haldwani
+graphic era | Graphic Era University | Dehradun
+amrapali | Amrapali University | Haldwani
+iit roorkee | IIT Roorkee | Roorkee
+
+# ---- Rajasthan / Gujarat ----
+bits pilani|^bits$ | BITS Pilani | Pilani
+manipal university jaipur|muj | Manipal University Jaipur | Jaipur
+poornima | Poornima University | Jaipur
+jecrc|jaipur engineering college and research | JECRC | Jaipur
+arya college | Arya College of Engineering | Jaipur
+iis deemed|iis university | IIS University | Jaipur
+pacific (institution|institute|university|academy) | Pacific University | Udaipur
+parul university | Parul University | Vadodara
+sigma university | Sigma University | Vadodara
+nirma | Nirma University | Ahmedabad
+ahmedabad university | Ahmedabad University | Ahmedabad
+adani university | Adani University | Ahmedabad
+silver oak | Silver Oak University | Ahmedabad
+\blj university|new lj institute|l j institute | LJ University | Ahmedabad
+gls university|^gls$ | GLS University | Ahmedabad
+gujarat technological university|^gtu$ | Gujarat Technological University | Ahmedabad
+gujarat university | Gujarat University | Ahmedabad
+indus university | Indus University | Ahmedabad
+jg university | JG University | Ahmedabad
+pandit deendayal|\bpdeu\b | Pandit Deendayal Energy University | Gandhinagar
+gandhinagar university | Gandhinagar University | Gandhinagar
+marwadi | Marwadi University | Rajkot
+atmiya | Atmiya University | Rajkot
+a ?d patel institute | A.D. Patel Institute of Technology | Anand
+g ?h patel | G.H. Patel College of Engineering | Anand
+cvm university | CVM University | Anand
+dharmsinh desai|\bddu\b | Dharmsinh Desai University | Nadiad
+sarvajanik | Sarvajanik College of Engineering | Surat
+shree swami atmanand | Shree Swami Atmanand Saraswati Institute | Surat
+gyanmanjari | Gyanmanjari Innovative University | Bhavnagar
+
+# ---- Madhya Pradesh / Chhattisgarh ----
+acropolis|^aitr$ | Acropolis Institute of Technology and Research | Indore
+\bsvvv\b|shri? vaishnav|shree vaishnav | Shri Vaishnav Vidyapeeth Vishwavidyalaya | Indore
+iips davv | IIPS DAVV | Indore
+(iet|institute of engineering( and technology)?) (davv|devi ahilya)|^iet davv|^iet indore$|institute of engineering and technology indore | IET DAVV | Indore
+davv|devi ahilya | Devi Ahilya Vishwavidyalaya | Indore
+indore institute of science|\biist\b | Indore Institute of Science and Technology | Indore
+sage university | SAGE University | Indore
+medi ?caps | Medi-Caps University | Indore
+ips academy|institute of engineering and science ips | IPS Academy | Indore
+oriental university | Oriental University | Indore
+oriental institute of science|\boist\b | Oriental Institute of Science and Technology | Bhopal
+oriental college of technology|^oct$ | Oriental College of Technology | Bhopal
+lnct indore|lakshmi narain college of technology indore | LNCT Indore | Indore
+lnct|lakshmi narain | LNCT Group | Bhopal
+chameli devi|\bcdgi\b | Chameli Devi Group of Institutions | Indore
+prestige institute | Prestige Institute of Engineering | Indore
+sushila devi bansal|\bsdbct\b | Sushila Devi Bansal College | Indore
+sri aurobindo institute of technology | Sri Aurobindo Institute of Technology | Indore
+shivajirao kadam | Shivajirao Kadam Institute of Technology | Indore
+shri govindram seksaria|sgsits | SGSITS | Indore
+\bsviit\b | SVIIT (SVVV) | Indore
+skitm | SKITM | Indore
+nmims indore | NMIMS Indore | Indore
+holkar science | Holkar Science College | Indore
+swami vivekanand college of engineering | Swami Vivekanand College of Engineering | Indore
+uit rgpv shivpuri | UIT RGPV Shivpuri | Shivpuri
+rgpv|rajiv gandhi proudyogiki|uit rgpv | RGPV | Bhopal
+technocrats | Technocrats Institute of Technology | Bhopal
+vit bhopal|vellore institute of technology bhopal | VIT Bhopal University | Bhopal
+nit bhopal|\bmanit\b | MANIT Bhopal | Bhopal
+jagran lakecity | Jagran Lakecity University | Bhopal
+sagar institute | Sagar Group of Institutions (SIRT/SISTec) | Bhopal
+barkatullah | Barkatullah University | Bhopal
+bansal (college|institute) | Bansal Group of Institutes | Bhopal
+ies university | IES University | Bhopal
+adina institute | Adina Institute of Science and Technology | Sagar, Madhya Pradesh
+samrat ashok | Samrat Ashok Technological Institute | Vidisha
+jabalpur engineering college | Jabalpur Engineering College | Jabalpur
+gyan ganga | Gyan Ganga College of Technology | Jabalpur
+shri ram institute of science | Shri Ram Institute of Science and Technology | Jabalpur
+madhav institute|mits gwalior | Madhav Institute of Technology and Science | Gwalior
+vikram university | Vikram University | Ujjain
+mahakal group | Mahakal Group of Institutes | Ujjain
+mit ujjain | MIT Ujjain | Ujjain
+mandsaur | Mandsaur University | Mandsaur
+nit raipur | NIT Raipur | Raipur
+iiit naya raipur | IIIT Naya Raipur | Raipur
+
+# ---- Maharashtra / Goa ----
+iit bombay | IIT Bombay | Mumbai
+iim mumbai | IIM Mumbai | Mumbai
+mumbai university|university of mumbai | University of Mumbai | Mumbai
+thakur college of engineering | Thakur College of Engineering and Technology | Mumbai
+thakur shyamnarayan | Thakur Shyamnarayan Degree College | Mumbai
+st francis institute | St. Francis Institute of Technology | Mumbai
+k ?j somaiya | K.J. Somaiya College of Engineering | Mumbai
+fr conceicao|\bcrce\b | Fr. Conceicao Rodrigues College of Engineering | Mumbai
+vesit | VESIT | Mumbai
+jai hind college | Jai Hind College | Mumbai
+k ?p ?b hinduja | K.P.B. Hinduja College of Commerce | Mumbai
+guru nanak institute of management | Guru Nanak Institute of Management Studies | Mumbai
+government polytechnic mumbai | Government Polytechnic Mumbai | Mumbai
+sies | SIES Graduate School of Technology | Navi Mumbai
+smt indira gandhi college of engineering | Smt. Indira Gandhi College of Engineering | Navi Mumbai
+a ?c patil | A.C. Patil College of Engineering | Navi Mumbai
+chhatrapati shivaji maharaj university | Chhatrapati Shivaji Maharaj University | Panvel
+symbiosis institute of technology | Symbiosis Institute of Technology | Pune
+symbiosis | Symbiosis International University | Pune
+vit pune|vishwakarma institute | Vishwakarma Institute of Technology | Pune
+mit wpu|mit world peace | MIT World Peace University | Pune
+mit academy of engineering|\bmitaoe\b | MIT Academy of Engineering | Pune
+coep | COEP Technological University | Pune
+pune university|\bsppu\b|savitribai phule | Savitribai Phule Pune University | Pune
+sinhgad institute of technology lonavala | Sinhgad Institute of Technology | Lonavla
+sinhgad | Sinhgad Institutes | Pune
+mmit | MMIT Lohgaon | Pune
+keystone school of engineering | Keystone School of Engineering | Pune
+pimpri chinchwad|pccoe | Pimpri Chinchwad College of Engineering | Pimpri
+d ?y patil college of engineering akurdi|dy patil | D.Y. Patil College of Engineering | Pimpri
+jspm | JSPM University | Pune
+zeal college | Zeal College of Engineering | Pune
+marathwada mitramandal | Marathwada Mitramandal College of Engineering | Pune
+pune institute of computer|^pict$ | Pune Institute of Computer Technology | Pune
+des pune university | DES Pune University | Pune
+iiit pune | IIIT Pune | Pune
+snbp | SNBP International School | Pune
+yeshwantrao chavan|\bycce\b | Yeshwantrao Chavan College of Engineering | Nagpur
+ramdeobaba | Ramdeobaba University | Nagpur
+vnit | VNIT Nagpur | Nagpur
+hislop | Hislop College | Nagpur
+jhulelal | Jhulelal Institute of Technology | Nagpur
+sant gadge baba | Sant Gadge Baba Amravati University | Amravati
+shivaji university | Shivaji University | Kolhapur
+sanjay ghodawat | Sanjay Ghodawat University | Kolhapur
+pvpit | PVPIT Budhgaon | Sangli
+sanjivani | Sanjivani University | Kopargaon
+sandip university | Sandip University | Nashik
+mgm university | MGM University | 19.8762,75.3433,Maharashtra
+
+# ---- Karnataka ----
+manipal institute of technology bengaluru | MIT Bengaluru | Bangalore
+manipal | Manipal Academy of Higher Education | Udupi
+nmamit|n ?m ?a ?m institute | NMAM Institute of Technology | Udupi
+nitk|nit surathkal | NITK Surathkal | Mangalore
+sahyadri college | Sahyadri College of Engineering | Mangalore
+sapthagiri|saptagiri | Sapthagiri NPS University | Bangalore
+sai vidya | Sai Vidya Institute of Technology | Bangalore
+alliance university | Alliance University | Bangalore
+bangalore institute of technology | Bangalore Institute of Technology | Bangalore
+reva university | REVA University | Bangalore
+national public school rajajinagar | National Public School Rajajinagar | Bangalore
+dayananda? sagar university | Dayananda Sagar University | Bangalore
+dayananda? sagar|dsatm | Dayananda Sagar Institutions | Bangalore
+new horizon college | New Horizon College of Engineering | Bangalore
+christ university | Christ University | Bangalore
+st joseph s university | St. Joseph's University | Bangalore
+pes university|^pes$ | PES University | Bangalore
+dr ambedkar institute of technology | Dr. Ambedkar Institute of Technology | Bangalore
+presidency university | Presidency University | Bangalore
+bmsit | BMS Institute of Technology and Management | Bangalore
+bms college | BMS College of Engineering | Bangalore
+sjb institute | SJB Institute of Technology | Bangalore
+east point college | East Point College of Engineering | Bangalore
+east west institute | East West Institute of Technology | Bangalore
+s ?vyasa | S-VYASA University | Bangalore
+jain university|jain deemed | Jain University | Bangalore
+atria | Atria Institute of Technology | Bangalore
+vijaya vittala | Vijaya Vittala Institute of Technology | Bangalore
+chanakya university | Chanakya University | Bangalore
+rv university|rv college|\brvce\b | RV University / RVCE | Bangalore
+scaler school | Scaler School of Technology | Bangalore
+vtu|visvesvaraya technological | Visvesvaraya Technological University | Belgaum
+siddaganga | Siddaganga Institute of Technology | Tumkur
+gsssietw | GSSSIETW | Mysore
+
+# ---- Tamil Nadu / Puducherry ----
+iit madras|indian institute of technology madras | IIT Madras | Chennai
+anna university|^anna$ | Anna University | Chennai
+srm valliammai | SRM Valliammai Engineering College | Chennai
+srm university ramapuram | SRM Ramapuram | Chennai
+srm university ap | SRM University AP | Guntur
+\bsrm\b|srmist | SRM Institute of Science and Technology | Chennai
+vit chennai | VIT Chennai | Chennai
+vit vellore|vellore institute of technology|^vit$|^vit university$ | VIT Vellore | Vellore
+chennai institute of technology | Chennai Institute of Technology | Chennai
+sri sairam | Sri Sairam Engineering College | Chennai
+\bssn\b | SSN College of Engineering | Chennai
+sri venkateswara college of engineering|^svce$ | Sri Venkateswara College of Engineering | Chennai
+rajalakshmi engineering | Rajalakshmi Engineering College | Chennai
+rajalakshmi institute | Rajalakshmi Institute of Technology | Chennai
+easwari | Easwari Engineering College | Chennai
+saveetha | Saveetha Engineering College | Chennai
+loyola institute of technology | Loyola Institute of Technology | Chennai
+st joseph s college of engineering | St. Joseph's College of Engineering | Chennai
+panimalar | Panimalar Engineering College | Chennai
+r ?m ?k college|\brmk\b|rmd engineering | RMK Group of Institutions | Chennai
+new prince shri bhavani | New Prince Shri Bhavani College of Engineering | Chennai
+amet university | AMET University | Chennai
+kcg | KCG College of Technology | Chennai
+arunachala college of engineering for women | Arunachala College of Engineering for Women | Nagercoil
+st xavier s catholic college | St. Xavier's Catholic College of Engineering | Nagercoil
+kprcas|kpr college of arts | KPR College of Arts Science and Research | Coimbatore
+kpr|kpriet | KPR Institute of Engineering and Technology | Coimbatore
+sri krishna college of engineering and technology|\bskcet\b | Sri Krishna College of Engineering and Technology | Coimbatore
+kit kalaignar|kalaignarkarunanidhi | KIT – Kalaignarkarunanidhi Institute of Technology | Coimbatore
+psg | PSG College of Technology | Coimbatore
+amrita | Amrita Vishwa Vidyapeetham | Coimbatore
+bharathiar | Bharathiar University | Coimbatore
+dr n ?g ?p | Dr. N.G.P. Institute of Technology | Coimbatore
+sri eshwar | Sri Eshwar College of Engineering | Coimbatore
+sri shakthi | Sri Shakthi Institute of Engineering and Technology | Coimbatore
+coimbatore institute of technology | Coimbatore Institute of Technology | Coimbatore
+kongu engineering | Kongu Engineering College | Erode
+kangeyam | Kangeyam Institute of Technology | Tiruppur
+paavai | Paavai Engineering College | Namakkal
+vivekanandha college | Vivekanandha College of Engineering for Women | Tiruchengode
+annapoorna | Annapoorna Engineering College | Salem
+mepco | Mepco Schlenk Engineering College | Sivakasi
+ayya nadar janaki ammal|anjac | Ayya Nadar Janaki Ammal College | Sivakasi
+thiagarajar | Thiagarajar College of Engineering | Madurai
+kamaraj university | Madurai Kamaraj University | Madurai
+psna | PSNA College of Engineering | Dindigul
+national institute of technology tiruchirappalli|nit trichy | NIT Tiruchirappalli | Tiruchirappalli
+government college of engineering srirangam | Government College of Engineering Srirangam | Tiruchirappalli
+dhanalakshmi srinivasan | Dhanalakshmi Srinivasan University | Tiruchirappalli
+annai vailankanni | Annai Vailankanni Arts and Science College | Thanjavur
+sri manakula vinayagar | Sri Manakula Vinayagar Engineering College | Puducherry
+
+# ---- Kerala ----
+college of applied science (ihrd )?chelakkara|chelakkara | College of Applied Science Chelakkara | 10.6930,76.3460,Kerala
+college of engineering cherthala|cherthala | College of Engineering Cherthala | 9.6840,76.3360,Kerala
+calicut university|university of calicut|^calicut$ | University of Calicut | 11.1340,75.8920,Kerala
+sadanam kumaran | Sadanam Kumaran College | Palakkad
+apj abdul kalam technological university|\bktu\b | APJ Abdul Kalam Technological University | Thiruvananthapuram
+muthoot | Muthoot Institute of Technology and Science | Kochi
+cusat | CUSAT | Kochi
+amal jyothi | Amal Jyothi College of Engineering | Kottayam
+vimal jyothi | Vimal Jyothi Engineering College | Kannur
+gec thrissur|government engineering college thrissur | Government Engineering College Thrissur | Thrissur
+darul huda | Darul Huda Islamic University | 11.0410,75.9300,Kerala
+
+# ---- Telangana / Andhra Pradesh ----
+iiit hyderabad | IIIT Hyderabad | Hyderabad
+anurag university | Anurag University | Hyderabad
+malla reddy | Malla Reddy Institutions | Hyderabad
+aurora | Aurora University | Hyderabad
+bvrit narsapur|bv raju|^bvrit$ | B.V. Raju Institute of Technology | 17.7260,78.2560,Telangana
+vardhaman college | Vardhaman College of Engineering | Hyderabad
+vidya jyothi | Vidya Jyothi Institute of Technology | Hyderabad
+\bcbit\b|chaitanya bharathi | Chaitanya Bharathi Institute of Technology | Hyderabad
+sreyas | Sreyas Institute of Engineering and Technology | Hyderabad
+ace engineering | ACE Engineering College | Hyderabad
+stanley college | Stanley College of Engineering for Women | Hyderabad
+matrusri | Matrusri Engineering College | Hyderabad
+keshav memorial | Keshav Memorial Engineering College | Hyderabad
+gnits | G. Narayanamma Institute of Technology and Science | Hyderabad
+vignana bharathi | Vignana Bharathi Institute of Technology | Hyderabad
+vignan s institute of management and technology for women | Vignan's Institute for Women | Hyderabad
+kg reddy | KG Reddy College of Engineering | Hyderabad
+gokaraju | Gokaraju Rangaraju Institutions | Hyderabad
+vnr ?vjiet | VNR VJIET | Hyderabad
+woxsen | Woxsen University | Hyderabad
+avn institute | AVN Institute of Engineering and Technology | Hyderabad
+avinash college | Avinash College of Commerce | Hyderabad
+neil gogte | Neil Gogte Institute of Technology | Hyderabad
+cmr engineering | CMR Engineering College | Hyderabad
+kommuri pratap reddy | Kommuri Pratap Reddy Institute of Technology | Hyderabad
+nxtwave|\bniat\b | NxtWave Institute of Advanced Technologies | Hyderabad
+kakatiya institute | Kakatiya Institute of Technology and Science | Warangal
+sr university | SR University | Warangal
+pragati engineering | Pragati Engineering College | Kakinada
+aditya | Aditya University | Kakinada
+vignan | Vignan's University | Guntur
+kl university|koneru|\bkluniversity\b | KL University | Guntur
+vit ap | VIT-AP University | Guntur
+vasireddy venkatadri | Vasireddy Venkatadri Institute of Technology | Guntur
+andhra university | Andhra University | Visakhapatnam
+gitam | GITAM University | Visakhapatnam
+vishnu institute | Vishnu Institute of Technology | Bhimavaram
+miracle educational | Miracle Educational Society | Vizianagaram
+mohan babu | Mohan Babu University | Tirupati
+
+# ---- East / North-East ----
+iit kharagpur | IIT Kharagpur | Kharagpur
+institute of engineering and management|^iem$ | Institute of Engineering and Management | Kolkata
+university of engineering and management|\buem\b | University of Engineering and Management | Kolkata
+narula | Narula Institute of Technology | Kolkata
+calcutta university|university of calcutta | University of Calcutta | Kolkata
+brainware | Brainware University | Kolkata
+netaji subhash engineering | Netaji Subhash Engineering College | Kolkata
+techno main|techno india | Techno India Group | Kolkata
+future institute of engineering | Future Institute of Engineering and Management | Kolkata
+maulana abul kalam azad|makaut | MAKAUT | Kolkata
+heritage institute of technology | Heritage Institute of Technology | Kolkata
+jadavpur | Jadavpur University | Kolkata
+rcc institute | RCC Institute of Information Technology | Kolkata
+swami vivekananda institute of science | Swami Vivekananda Institute of Science and Technology | Kolkata
+mckv | MCKV Institute of Engineering | Howrah
+haldia | Haldia Institute of Technology | Haldia
+nit durgapur | NIT Durgapur | Durgapur
+siliguri institute | Siliguri Institute of Technology | Siliguri
+kiit|kalinga institute of industrial | KIIT University | Bhubaneswar
+c ?v raman global | C.V. Raman Global University | Bhubaneswar
+siksha o anusandhan|\bsoa\b | Siksha 'O' Anusandhan | Bhubaneswar
+odisha university of technology|\boutr\b | Odisha University of Technology and Research | Bhubaneswar
+sri sri university | Sri Sri University | Cuttack
+driems | DRIEMS University | Cuttack
+bput | Biju Patnaik University of Technology | Rourkela
+government college of engineering kendujhar | Government College of Engineering Keonjhar | 21.6300,85.5800,Odisha
+indian institute of management sambalpur | IIM Sambalpur | Sambalpur
+iit ism|ism dhanbad | IIT (ISM) Dhanbad | Dhanbad
+iit patna | IIT Patna | Patna
+gauhati university | Gauhati University | Guwahati
+nit silchar | NIT Silchar | Silchar
+
+# ---- International ----
+federal university of technology akure|^futa$ | Federal University of Technology Akure | 7.3000,5.1360,Nigeria
+university of ibadan | University of Ibadan | 7.4440,3.8990,Nigeria
+university of port harcourt | University of Port Harcourt | 4.9000,6.9200,Nigeria
+obafemi awolowo | Obafemi Awolowo University | 7.5180,4.5270,Nigeria
+university of lagos|surulere | University of Lagos | 6.5160,3.3900,Nigeria
+universiti teknologi malaysia|^utm$ | Universiti Teknologi Malaysia | 1.5590,103.6380,Malaysia
+sunway | Sunway College | 3.0670,101.6040,Malaysia
+tribhuvan | Tribhuvan University | 27.6820,85.2870,Nepal
+university of waterloo | University of Waterloo | 43.4720,-80.5440,Canada
+superior university | Superior University | 31.4700,74.3000,Pakistan

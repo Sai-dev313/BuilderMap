@@ -1,0 +1,1113 @@
+10	college
+10	pune
+8	savpm
+6	na
+6	ignou
+4	kv
+4	sit
+4	none
+4	delhi public school
+3	school
+3	vedantu
+3	colonels academy
+3	mumbai
+3	st mary s high school
+3	vision institute of technology
+3	indore
+3	kkp engineering college
+2	msu
+2	ips
+2	institute of chartered accountants of india
+2	cca school
+2	cuet
+2	institute of engineering and technology
+2	iet
+2	miva open university
+2	bosscoder school of technology
+2	jain heritage
+2	tirumala engineering college
+2	college student
+2	aes junior college
+2	mirai school of technology
+2	dps
+2	rgpvca
+2	govt h s school
+2	kit
+2	techno bengal institute of technology
+2	indira gandhi national open university
+2	iit
+2	national institute of open schooling
+2	st gregorios high school
+1	walkover university
+1	ipcowala institute of engineering and technology
+1	wainganga college of engineering and management
+1	crescent model higher secondary school
+1	yenepoya university
+1	parramatta high school
+1	government pu college for girls
+1	college of applied science chelakara
+1	idk
+1	federal university of agriculture abeokuta ogun state nigeria
+1	east delta university
+1	cyber asia university
+1	universitas terbuka
+1	lakshmi ammal polytechnic college
+1	ignou university
+1	allen
+1	eskisehir technical university
+1	msruas
+1	faculty des science taroudant
+1	nios
+1	jaipuria institute of management
+1	government graduate college of science
+1	sir m visvesvaraya institute of
+1	narasaraopeta engineering college
+1	viva institute of technology
+1	st xavier s collegeiate school
+1	ekc sheppey college
+1	indira gandhi institute of technology sarang
+1	maturi venkata subbaroa engineering college
+1	baptist academy
+1	universidad mayor de san andres
+1	nri institute of technology agiripilli
+1	deep run high school
+1	indra gandhi university
+1	st anne s convent school
+1	quaid e awam university of engineering science and technology nawabshah
+1	mar baselious institute of technology and science
+1	xaviers institute of technology
+1	aes
+1	kendriya vidyalaya no 1
+1	s g public school
+1	bgs engineering and technology
+1	oriental college of technollogy
+1	air force bal bharati school
+1	andhrauniversity
+1	ramjas intl school
+1	gyanodaya university
+1	working professional
+1	gmrit du
+1	ambedkar dseu shakarpur campus 1
+1	mahatma gandhi mission college of engineering and technology kamothe
+1	guru ghasidas university
+1	deerwalk institute of technology
+1	swarnandhra college of engineering and technology
+1	meiran community senior high school
+1	ukf college of engineering and technology
+1	shivaji rao kadam institute technology and management
+1	shir vaishnav institute of management and science
+1	university of ilorin
+1	woodland school
+1	acet
+1	s r m institute of science and technology kattankulathur
+1	pwioi
+1	govt higher secondary school pangin siang district arunachal pradesh
+1	st xaviers catholic college of engineering
+1	srdav public school dayanand vihar
+1	rajshree institute of management and technology
+1	astral institute of technology and research
+1	bhoj reddy engineering college for women
+1	universal skill technology university
+1	kathmandu university
+1	sagar public school rohit nagar
+1	veer surendra sai university of technology
+1	dayanadsagar college of engineering
+1	accurate institute of management and technology
+1	rizvi college of engineering bandra west
+1	narsee monjee institute of management studies
+1	iiitnr
+1	sd bansal
+1	nri
+1	city star convent school
+1	itm university
+1	modern college
+1	ellenki college of engineering and technology
+1	rivers state university of science nigeria
+1	ukf college of engineering
+1	vsics
+1	mitwpu
+1	university of benin
+1	upl university of sustainable technology
+1	vmtw
+1	institute of management studies
+1	vidyasagar college
+1	institute of engineering and technology devi ahiliya vishwavidyalaya
+1	rpl maheshwari
+1	null
+1	ies college of technology
+1	ips college
+1	swami vivekanand
+1	jawaharlal institute of technology
+1	dr b r ambedkar national institute of technology
+1	vivekananda institute of technology
+1	mit
+1	cmr college
+1	gap year
+1	vandematram higher secondary school misrod
+1	not
+1	jamia millia islamia
+1	oriental oct
+1	city international school kothrud
+1	international islamic university chittagong
+1	sgt university
+1	undergraduate
+1	st marys
+1	marri laxman reddy institute of technology and mangement
+1	district senior college
+1	mvsr
+1	indira priya darshini
+1	holy sprit
+1	ambrose ali university ekpoma
+1	ips acedmy
+1	bouseti
+1	indraprastha engineering college
+1	university of medical science ondo
+1	seeking admission
+1	ncat
+1	not in any school yet
+1	unilag
+1	ahmadu bello university
+1	lasu
+1	baptist academy boys
+1	nps ypr
+1	nehru college
+1	the american college
+1	sri ramachandra higher education of research and institutions
+1	sree mookambika institute of dental sciences
+1	shri rgp gujarati professional institute
+1	ogun state institute of technology igbesa
+1	sds collge
+1	shiv kumar singh institution of science and technology
+1	laxmi narain group of college and excellence
+1	pvg s coet
+1	smk
+1	ldrp
+1	jyothy intstitute of technology
+1	renaissance
+1	gurunanak
+1	kamarajar university
+1	university of moratuwa
+1	raj kumar goel institute of technology
+1	navy children school
+1	mksss cummins college of engineering for women
+1	united institute group of technology
+1	centurion university of management and technology
+1	meenakshi ramaswamy engineering college
+1	facult des sciences bn m sik
+1	altamash
+1	sma wr supratman 2 medan
+1	piemr
+1	scout college
+1	university visvesvaraya college of engineering
+1	shri ramswaroop memorial university
+1	zeal engineering and research
+1	bvrit n
+1	arunachala college engineering for women
+1	arunachala college of engineering
+1	manakula vinayagar institute of technology
+1	dmi engineering college
+1	glad institute of technology
+1	bharath university
+1	the sia college of higher education
+1	sri sri gurukul
+1	jss science and technological university
+1	kammavari sangha institute of technology
+1	dps electronic city
+1	dps east
+1	bgs national public school
+1	university of ilorin nigeria
+1	venkat international
+1	ned university of engineering and technology karachi
+1	turkish aeronautical association university
+1	arunachala hi technology engineering college
+1	escola municipal professora maria martins mariinha
+1	universal ai university
+1	g b pant dseu engineering college
+1	furkating college autonomous
+1	ramachandra college of engineering
+1	iar university
+1	rps college of engineering and technology
+1	jntuh
+1	kwara state university
+1	government engineering college palamu
+1	sri lakshmi college of science and management
+1	ghani khan choudhury institute of engineering and technology
+1	shri g s institute of technology and sciences
+1	sri ramakrishna engineering college
+1	satyug dharshan institute of engineering and technology
+1	renaissance university
+1	mangalayatan university
+1	don bosco institute of technology
+1	sri venkateshwara college of engineering
+1	vishisth management
+1	mp college
+1	k iit world school
+1	pmo gulshan colony taxila iqbal campus
+1	bhartiya vidhya perth
+1	sai international school
+1	birla institute of technology and science
+1	uec
+1	mahakal institute of technology
+1	dave
+1	prashanti college
+1	university teknologi malaysia
+1	gayatri vidya parishad
+1	rajarajeshwari college of engineering
+1	chittagong university of engineering and technology chittagong
+1	rathnavali college
+1	holy cross school
+1	nss
+1	rajarajeswari college of engineering
+1	ahalia school of pharmacy
+1	pkdas college if nursing
+1	rgm
+1	cit institute of engineering and technology
+1	nutan maharashtra institute of engineering and technology
+1	uniosun
+1	round rock high school
+1	simet college of nursing
+1	kcc itm
+1	kmct institute of technology and management
+1	kmct institute of technology and management kuttipuram
+1	gates institute of technology
+1	sns
+1	snn
+1	sri sai pu science and commerce college dharwad
+1	malabar polytechnic campus
+1	gov women s college tvm
+1	shah and anchor kuttchi engineering college
+1	mk sarmani
+1	lotus academy
+1	st xavier
+1	d y patil international university akrudi
+1	genba sopanrao moze college of engineering balewadi
+1	bk birla
+1	gtbit
+1	drop year
+1	lead city university
+1	pgmcoe
+1	sm joshi college
+1	red rose convent school
+1	maulana azad national urdu university
+1	chattogram college
+1	bright university
+1	bit
+1	global institute of engineering and technology giet
+1	shri vishwakarma skill university
+1	rao bahaddur y mahabaleshwarappa engineering college
+1	lakireddy balireddy college of engineering
+1	bms
+1	sadanam kumar college
+1	anjuman islam kalsekar polytechnic
+1	mar baselios institute of technology and science kothamangalam
+1	vms
+1	dbatu university
+1	bsa college of engineering and technology
+1	pg dav senior secondary school
+1	harcourt butler sr sec school
+1	symbosysis
+1	upes
+1	klu
+1	nit kkr
+1	dr d y patil
+1	uoc
+1	cutn
+1	dmbh collegiate school
+1	7ggu
+1	475 university street
+1	bm group or institute
+1	dwarkadas j sanghavi college of engineering
+1	pw institute of innovation
+1	kaushalya the skill university
+1	sky heights academy
+1	apj abdul kalam university
+1	svits
+1	narmada vidya sagar
+1	ist
+1	aitk
+1	passed
+1	uniben
+1	aacharya nagarjuna university
+1	malik deenar
+1	west bengal goverment school
+1	mits university
+1	ridgeline high schol
+1	jaipuria institute
+1	house wife
+1	dav public school chandrasekharpur
+1	kmec
+1	er perumal mannimekalai college of engineering
+1	yan an university
+1	iiit rgukt rk valley
+1	saltbrook senior secondary school
+1	adustech
+1	sri dev suman
+1	dr mgr university
+1	sir syed university of engineering and technology
+1	national forensic sciences university
+1	iimt college of engineering
+1	finolex academy of management and technology
+1	vjti
+1	rv univrsity
+1	agni college
+1	st joseph
+1	vels
+1	b m s c e
+1	national university fairview
+1	bmsce banglore
+1	sinhagad institute of technology
+1	p s n a college of engineering and technology
+1	velammal engineering college
+1	kongu
+1	university putra malaysia
+1	cloud and ai engineer
+1	sri siddhartha school of engineering
+1	auro university
+1	hp siksha niketan inter college
+1	bhai parmanand vidya mandir
+1	sardar vallabhbhai patel institute
+1	rajagiri college
+1	ld college of engineering
+1	university of kerala
+1	navrachana university
+1	meenakshi academy of higher education and research
+1	makueni school kenya
+1	jerusalem college of engineering
+1	baba saheb dr bhimrao ambedkar college of agricultural engineering and technology
+1	st xavier catholic college of engineering
+1	the s i a college of higher education
+1	navshyadri group of institutions
+1	velore institute of technology
+1	jaikranti college
+1	ct institute
+1	arunachala arts and science college for women
+1	maharana institute of professional studies
+1	k k wagh institute of engineering research and education
+1	shri bhagubhai mafatlal polytechnic and college of engineering
+1	united college engineering and research
+1	ms ramaiah university of applied sciences
+1	k g reddy college of engeenering
+1	physics wallah institute of innovation
+1	shrinathji institute of technology and engineering
+1	scsmcoe
+1	maturi venkata subba rao engineering college
+1	pvg s college of technology and management
+1	karnavati university
+1	iiit manipur
+1	banglore institute of technology
+1	jd college of engeenering and management
+1	st annes convent school
+1	hkbk college of engineering
+1	david model senior secondary school
+1	fafaf
+1	gagaga
+1	b s abdur rahman institute of science and technology
+1	united university
+1	abdul kalam university
+1	moradbad institute of technology
+1	rns institute of technology
+1	dypcoe akurdi
+1	techno international newtown
+1	mahatma gandhi memorial mgm college of engineering
+1	govt kakatiya post graduate college
+1	gurunanak institute of technology nagpur
+1	rathinam institute of technology
+1	amrutvahini college of engineering
+1	bharatiya vidya bhavan college
+1	rajindra coolege
+1	goa college of architecture
+1	c l public school
+1	techno engineering college banipur
+1	lj institute of engineering and technology
+1	rao bahadur y mahableshwar engineering college
+1	madan bhandari memorial college
+1	pacific
+1	ratan tata maharashtra state school university
+1	virtual university of pindi gheb
+1	global institute of engineering and technology
+1	lloyd institute of engineering and technology
+1	subedar shikshan snasthan
+1	swami shraddhanand college
+1	lj polytechnic ahemdabad
+1	asha modern internation
+1	sandip foundation
+1	swami vivekanand vidyalaya and junior college gonewadi
+1	savm
+1	sagar public school
+1	navrachna
+1	vidyavahini first grade college
+1	sistec gn
+1	punjab agricultural university
+1	fedral university of technology
+1	universal skilltech university
+1	sr dav public school dayanand vihar
+1	iceem
+1	bbdniit
+1	pm shri kvs crpf talegaon
+1	madhyamik sala
+1	chatrapati shahu ji maharaj university
+1	mordern institute of technology and research centre
+1	klh university
+1	ras bihari bose subharti university
+1	n k b r college of pharmacy and resarch center
+1	cambridge court high school
+1	u p board
+1	b v raju institute of technology
+1	manav rachna university
+1	vit bibwewadi
+1	jain college of engineering and technology
+1	tku college
+1	kusat
+1	wisdom world school kurukshetra
+1	vidyarthi college
+1	rajiv gandhi college of engineering and technology
+1	mcet
+1	shri bhagubhai mafatlal college
+1	federal university of technology babura
+1	d a v senior secondary school sec 8c
+1	p b academic school
+1	swarnalila high school
+1	guru harkrishan public school
+1	karunya institute of technology and sciences
+1	shri gosar hansraj college
+1	shri bhagubhai mafatlal polytechnics
+1	see photos map of spring bells day boarding senor secondary school see outside spring bells day boarding senor secondary
+1	the vivekananda school
+1	ramjas
+1	shri ram global school
+1	shri bhagubhai mafatlal polytechnic vileparle
+1	gndu
+1	guru harkishan public school
+1	vivekanand education society of institution of technology
+1	jaypee university of engineering and technology
+1	dksgfahk
+1	dhsfkll
+1	cca
+1	delhi public school shaheedpath
+1	dav public school
+1	nmims mukesh patel
+1	dns inter college
+1	ces merceline junior college
+1	jai narain college of technology
+1	jaypee university
+1	velmmal vidyalaya annexure
+1	millennium institute of technology and science
+1	vantage hall girl s residential school
+1	jntu hyderabab
+1	mount litera zee school
+1	maulana azad national institute of technology
+1	rjpv universy
+1	padmashree bhausaheb vartak college
+1	bmsce
+1	shri ram murti smarak college of engineering and technology
+1	sri vasavi institute of engineering and technology
+1	prasad institute of technology
+1	swami vivekanand institute of engineering
+1	govt co ed sarvodaya vidyalaya
+1	no
+1	s p mandali s prin l n welingkar institute of management development and research
+1	academic heights public school
+1	central university of andhra pradesh
+1	floreto world school
+1	dg ruparel college
+1	sridevi women s engineering college
+1	kristu jayanti university
+1	swiss german university
+1	goa institute of management
+1	st joachim
+1	shree swaminarayan institute of technology
+1	mittal institute of technology
+1	g pullaiah college of engineering and technology
+1	centurion public school
+1	mangalmay institute of management and technology
+1	sampoorna institute of technology and research
+1	alvas degree college autonomous
+1	rashmi mourya
+1	rahul international
+1	kendriya vidyalaya
+1	abune gorgorious school
+1	kkr and ksr institute of technology and sciences
+1	pvg college of engineering technology and management
+1	bvrith college of engineering for women
+1	sunbeam school mughalsarai
+1	aryan institute of engineering and technology
+1	kurukshetra university
+1	ashok rao mane group of institute
+1	tkr college of engineering and technology
+1	sindh university
+1	rajsthan technical university
+1	a k t u
+1	mdu
+1	meri college of engineering and technology
+1	birla institute of technology
+1	st xavier s university
+1	shadan juniour college
+1	ab s rowland
+1	dr mahalingam college of engineering and technology
+1	rai university
+1	nagoan university
+1	king david academy
+1	hrrr
+1	sr dav public school pundag
+1	gandhi medical college
+1	bishop pereira memorial school
+1	tgpcet
+1	veer narmad south gujrat university
+1	christ deemed to be university
+1	rguhs
+1	royal indian high school
+1	lyc e baka tra
+1	bal bhavan public se sr school
+1	gfdfg
+1	beu
+1	pm shri govt higher secondary school paskhum
+1	d y patil college of engineering and technology
+1	prathyusha engineering college
+1	ssav hudco
+1	wamy international school
+1	btirt
+1	quaid e awam university of engineering science and technology larkana campus
+1	bannari amman institute of technology
+1	g pulla reddy engineering college
+1	euro international school
+1	kendriya vidyalaya no 2
+1	sri chaithanya
+1	sliate kandy
+1	narayana engineering college
+1	magnus global school
+1	sanjivini university kopergaove
+1	mahatma jotirao phule high school and junior college belvle bk
+1	makueni girls
+1	pm shri jnv jspur
+1	j j college of engineering and technology
+1	sreenarayanaguru open university
+1	dbrau
+1	malwa institute of technology
+1	school of computer science and it
+1	ipsa
+1	aravali college of engineering and management
+1	iet dav
+1	sgbau
+1	talla padmavati college of engineering autonomous
+1	white cloud college
+1	ribane laka maths science and ict school of specialisation
+1	malik deenar islamic academy
+1	walkover web solutions
+1	sage
+1	moi high school
+1	oriental college
+1	12
+1	choudhary charan singh
+1	ssr college of arts science and commerce
+1	capital university of science and technology
+1	bbscet
+1	mahindra university
+1	r m k engineering college
+1	agnel polytechnic vashi
+1	gh raisoni college of engineering and management
+1	pes modern college of engineering
+1	bharat institute of higher education and research
+1	indra gandhi open national university
+1	mmcoe
+1	turing college
+1	liwa university
+1	university of palermo
+1	great lakes institute of management
+1	sher e kashmir university of agriculture science and technology of kashmir
+1	ratan tata maharashtra state skill university
+1	centre point school
+1	shadan women s college of engineering and technology
+1	bbhsc
+1	federal university of technology minna
+1	stevens institute of technology
+1	saranathan college of engineering
+1	rec
+1	swami rama himalayan university
+1	don bosco academy
+1	kwame nkrumah university of science and technology
+1	university of skills training and entrepreneurial development
+1	federal polytechnic bauchi nigeria
+1	uet lahore
+1	nigera
+1	g narayanamma institute of technology and sciences
+1	spsu
+1	tunis business school
+1	gsss institute of engineering and technology for women
+1	uvas lahore
+1	university of education township lahore
+1	iiit sri city
+1	st joseph s higher secondary school
+1	university of mines and technology
+1	must
+1	datta meghe college of engineering
+1	trinity institute of professional studies
+1	jd college
+1	ashoka university
+1	escola sencudaria joaquim alberto chissano
+1	government degree college
+1	dhanalakshmi college of engineering
+1	baruneswar secondary school
+1	university of the people
+1	hindustan institute of technology and science
+1	k s r college of engineering
+1	university of karachi ubit
+1	eduvest learning institution
+1	universidad de buenos aires
+1	anuradha college of engineering and technology
+1	alt school africa
+1	guru jambheshwar university
+1	gayatri vidya parishad college for degree and pg courses
+1	pm shri kendriya vidyalaya nkj
+1	comsats university lahore
+1	british fort foundation
+1	the nobel school
+1	sir padampath singhania university
+1	b s abdur rahman crescent institute of science and technology
+1	vishwakarma government engineering college
+1	teegala krishna reddy engineering college
+1	university of wisconsin green bay
+1	banasthali university
+1	university of nigeria nsukka
+1	sardar patel university
+1	metea valley high school
+1	i shou university
+1	university of trunojoyo
+1	kwame nkrumah university of science and technology ghana
+1	ghana communication technology university
+1	jk lakshmipat university
+1	dalhousie hilltop school himachal pradesh
+1	national open university of nigeria
+1	thiyagarajar college of engineering
+1	siddhartha institute of engineering and technology
+1	n a
+1	nil
+1	meenakshi sundararajan engineering college
+1	nova scotia community college
+1	dypsem
+1	kgisl institute of technology
+1	chittagong university of engineering and technology
+1	prudence school
+1	jaypee university anoopshar
+1	vedha matriculation higher secondary school
+1	national forensic science university
+1	life long learner
+1	lingayas institution of management and technology
+1	st michael s high school
+1	the apollo university
+1	global academy of technology
+1	m d piji college
+1	rajiv gandhi pradhyogikiy vishvvidhalay
+1	amar singh college
+1	cmr technical campus
+1	national institute of technology
+1	nmims
+1	intellect cadet college talagang
+1	dps bangalore south
+1	central university
+1	st george school
+1	the university of western australia
+1	bml munjal university
+1	eswar college of engineering
+1	college of engineering and management kolaghat
+1	shri ram group of institutions
+1	gear innovative international school
+1	dr lankapalli bullayya college of engineering
+1	teerthanker mahaveer university
+1	international institute of professional studies
+1	masih sevashram inter college
+1	jagran public school
+1	inderprastha engineering college
+1	mirai school of technology bengaluru
+1	indian institute of information technology una
+1	umass amherst
+1	square college lekki
+1	federal university of technology minna nigeria
+1	banasthali vidyapith
+1	zenith school of ai
+1	chinmaya vishwa vidhyapeeth university
+1	ukhura n n high school
+1	university of the people pasadena ca usa
+1	feu institute of technology
+1	vel technology university
+1	alard university
+1	bangabasi college
+1	kle technological university
+1	geeta devi aggrawal public school
+1	akwa ibom state university
+1	politeknik baja tegal
+1	pm shri kendriya vidyalaya gachibowli
+1	jlu
+1	quantum university
+1	don bosco institute of technology bengalore
+1	bharathiyar matriculation higher secondary school
+1	fatima jinnah women university main campus
+1	canara engineering college manglore
+1	sheila raheja college
+1	j m rathi english school and junior college
+1	kilbil
+1	minhaj university lahore
+1	shambhunath institute of engineering and technology
+1	ae funai
+1	selangor matriculation college
+1	shri vishnu engineering college for women
+1	university of kelaniya
+1	lakshmi narayan college of technology
+1	shiv nadar university
+1	nri university
+1	tamkang university
+1	sunrise dnyanpeeth school
+1	virtual university pakistan
+1	rlt college
+1	arya grukul college juior college
+1	dcm yes
+1	mallareddy vishwavidyapeeth
+1	jss international school
+1	spirit grammar school system
+1	kushna kumar singh ji
+1	sri chaitanya vasishta bhavan manikonda
+1	aisect university
+1	pdea college of engineering
+1	pes institute of technology and management
+1	aptech
+1	govt college model town lahore
+1	uka tarsadia university
+1	government college of arts science and commerce quepem south goa goa
+1	205 school in tashkent
+1	finish
+1	ymca
+1	geetanjali college of engineering and technology
+1	bost university
+1	b technology
+1	mewar
+1	manav school of engineering and technology
+1	modern college of arts science and commerce
+1	pigier b nin
+1	govt islamia college civil lines lahore
+1	csiber college
+1	lj polytechnic
+1	tapi diploma engineering college
+1	g narayanamma institute of technology and science
+1	mahatma jyoti rao phoole
+1	deogiri
+1	j b e s
+1	hwuwj
+1	andra university
+1	delhi
+1	i m a fresher graduated things year
+1	glbitm
+1	tamil nadu university
+1	ss peter and pauls cathoilc prinary school
+1	masters union
+1	dav school
+1	lsa college
+1	rcciit
+1	gayathri vidya parshid pg and degree courses
+1	sahrdaya college of engineering and technology
+1	st joseph high school
+1	jntu
+1	guru gobind singh educational society s technical campus
+1	institute of technology and science
+1	tssms bscoer
+1	dps digboi
+1	sathyabama institute of science and technology
+1	st marys engineering college
+1	modi school
+1	srinivasa ramanujan institute of technology
+1	nrcm
+1	maharaja institute of technology thandavapura
+1	army institute of management and technology
+1	new government junior college
+1	m g science institute
+1	mit art design and technology
+1	dr sudhir chandra sur institute of technology and sports complex
+1	vishveshwarya technical university
+1	sgtbimit
+1	laksmi narain college of technology
+1	deccan college of engineering and technology
+1	vidyavardhaka college of engineering
+1	yeshwantroa chavan college of engineering
+1	shree devi institute of technology
+1	k ramakrishnan college of engineering
+1	army institute of technology
+1	vels university
+1	walchand college of engineering
+1	gnitc
+1	panjab university
+1	st aloysius deemed to be university
+1	padre conceicao college of engineering
+1	kipm college of engineering and technology
+1	manav rachna international institute of reserch and studies
+1	gujarat vidyapith
+1	anurag
+1	aissms institute of information technology
+1	gour mahavidyalaya
+1	iiita
+1	karunya university
+1	mit aoe
+1	jbiet
+1	national institute of technology surathkal karnataka
+1	ambika prasad memorial public school
+1	vidya college of engineering
+1	sanjay godawat university
+1	mlr institution of technology
+1	indian institute of technology
+1	cca school sec 4 gurugram
+1	st vincent palloti college of engineering and technology
+1	kalaingar karunanidhi institute of technology
+1	st paul s church college
+1	colonel s central academy
+1	kbt college of engineering
+1	doon university
+1	the national institute of engineering
+1	karpagam academy of higher education
+1	masters union university
+1	pm shri kendriya vidyalaya command hospital
+1	tarun niketan public school
+1	brookfield high school
+1	national forensic sciences university tripura
+1	vivekanda global university
+1	ratan tata maharashtra state skills university
+1	raha college
+1	birla institute of technology mesra
+1	government engineering college ramanagara
+1	world college of technology and management
+1	little angel high school
+1	vidyavardhini college of engineering and technology
+1	r v institute of technology and management
+1	bharati vidyapeeth s college of engineering
+1	bit sindri
+1	narayana educational institutions
+1	dkte society s institute of textile and engineering
+1	spit
+1	garden city university
+1	mgm
+1	nutan college of engineering and research
+1	dbra cm shri
+1	adgipd
+1	inti international university
+1	everest public senior secondary school
+1	dr babasaheb ambedkar technological university
+1	pankaj laddhad institute of technology and management studies buldhana
+1	everest public school
+1	t p s college
+1	government post graduate college haripur pakistan
+1	raghu engineering college
+1	pillai college of engineering
+1	rajni college
+1	avantika university
+1	shree ramswaroop memorial university
+1	vidyashilp university
+1	ams college of engineering
+1	rathinam technical campus
+1	guru tegh bahadur institute of technology
+1	cmr institute of technology
+1	autonomous university
+1	amrishbhai r patel school
+1	shree narayana guru vidhyalaya ahemdabad
+1	dada ramchand bakhru sindhu mahavidyalaya
+1	nitte meenakshi institute of technology
+1	pgdav uod
+1	maharaja institute of technology
+1	mpstme nmims
+1	r c patel college of engineering and polytechnic
+1	shrimati indira gandhi college
+1	galgotia college of engineering and technology
+1	i t s college mohan nagar
+1	st peter s school and jr college
+1	anil neerukonda institute of technology and sciences
+1	anjuman i islam s kalsekar technical campus
+1	lloyd institute of management and technology
+1	st mary s secondary school
+1	met institute of engineering
+1	st aloysius pre university college manglore
+1	tensor school of cs and ai
+1	university of veterary and animal sciences
+1	chinhoyi university of technology
+1	bhagwan devi institute of management and studies
+1	st xavier convent school
+1	sarvodaya mahavir inter vidyalaya
+1	my own school
+1	bhagubhai college
+1	chaudhary charan singh university
+1	genba sopanrao moze prashala
+1	government polytechnic college pala
+1	rnsit
+1	united college of engineering and research
+1	uiet panjab university
+1	netaji subhash university of technology
+1	dr pinnamaneni siddhartha institute of medical sciences and research foundation vijaywada andhrapradesh
+1	delhi public school ghaziabad
+1	shri shankaracharya institute of professional management and technology
+1	v g vaze college of arts commerce and science mulund east
+1	rawat public school
+1	bodoland university
+1	s e s polytechnic
+1	gh raisoni university
+1	salesian school
+1	ilead college
+1	jisu
+1	sardar doon public school
+1	swami vivekananda yoga anusandhana samsthana
+1	iswar saran degree college
+1	vvp engineering college
+1	aps shankar vihar
+1	mgm dr g y pathrikar college
+1	chhatrapati shivaji maharaj institute of technology
+1	mehtodist engneering
+1	vidyalanakr polytechnic
+1	unique group of institution
+1	academy of technology
+1	apsacs nmc
+1	don bosco school mirik
+1	dr d y patil institute of technology
+1	ramaiah university of applied sciences
+1	city montessori school
+1	vishwakarma university
+1	mit acsc
+1	shri rama bharti public school
+1	university of plymouth
+1	atomic energy central school 1 hyd
+1	hsnc university
+1	virtual university
+1	geethanjali institute of science and technology
+1	goverment polytechnic sutawali
+1	madhuben and bhanubhai patel institute of technology
+1	san jose state
+1	skc jr and degree college
+1	sharwood mahavidhalay
+1	high school
+1	mg institute of management and technology
+1	drs kiran pallavi global university
+1	atharva college of engineering
+1	suditi global academy
+1	madan mohan malviya university of technology
+1	rizvi college of engineering
+1	kle pu independent college
+1	kn modi university
+1	kkwieer
+1	kits akshar institute of technology
+1	central university of andhrapradesh
+1	annamcharya institute of technology and science
+1	m c s higher secondary school
+1	st joseph s indian composite pu college
+1	cvr college of engineering
+1	chikitsak samuha s patkar varde college
+1	shah and anchor kutchhi engineering college
+1	sal institute of technology and engineering research
+1	adamas university
+1	g h raisoni college of engineering and management
+1	seshadripuram independent pre university college
+1	methodist college of engineering and technology
+1	n k bagrodia public school
+1	bharatiya engineering science and technology innovation university
+1	gayatri vidya parishad college of engineering
+1	nsm public school
+1	s g balekundri institute of technology
+1	agriculture university faislabad
+1	jinnah science college
+1	madras institute of technology
+1	scs first grade college manglure
+1	dar e arqam school and
+1	chalapathi institute of engineering and technology
+1	bhavans adarsha vidyalaya
+1	pragathi degree college
+1	muthayammal engineering college
+1	st aloysius degree college
+1	jain college
+1	triveni school
+1	the northcap university
+1	cmr university
+1	shri guru gobind singhji institute of engineering and technology sggsie and t
+1	jagadguru kripalu university
+1	excellencia junior college
+1	jc bose university
+1	institute of aeronautical engineering
+1	sai spurthi institute of technology
+1	narsimha reddy engineering college
+1	next wave innovation in advanced technology
+1	francis xavier engineering college
+1	k s institute of technology
+1	khwaja mouinuddin chisti language university
+1	csi wesley institute of technology and sciences
+1	ssm institute of engineering and technology
+1	dav mmps bhawarmal
+1	mgit
+1	st john college of engineering and management
+1	mjp college
+1	central university of rajasthan
+1	sri balaji college of engineering and technology
+1	st xaviers college
+1	vasavi college of engineering
+1	siddhartha academy of higher education
+1	sadhu vaswani institute of management
+1	ies public school
+1	dr babasaheb ambedkar marathwada university
+1	k r b deegre college sikrari
+1	christ college of engineering
+1	jinnah public school
+1	pasific school of engineering
+1	pillai hoc college of engineering and technology
+1	tolani maritime institute
+1	tripura university
+1	st fidelis school
+1	miet
+1	shri p l memorial p g college
+1	aliah university
+1	government college of engineering and ceramic technology
+1	gna university
+1	vivekananda college
+1	dighra school
+1	govt college of engineering and textile technology
+1	sardar vallabhbhai national institute of technology
+1	assam don bosco university
+1	aissm institute of information technology
+1	university of petroleum and energy studies upes
+1	poona college of arts science and commerce
+1	vnsgu mkics
+1	raj rishi bharatrihi matsya university
+1	st kabir university
+1	mbita high school
+1	acharya narendra deva university of agriculture and technology
+1	tulsiramji gaikwad patil college of engineering and technology
+1	shaheed bhagat singh state university
+1	dhirubhai ambani university
+1	srms cet and r
+1	vidyalankar polytechnic wadala
+1	dihe
+1	bbit
+1	the mother s high school
+1	cert
+1	shree damodar college of commerce and economic
+1	state university of surabaya
+1	trident academy of technology
+1	chaudhari institute of nursing
+1	rani laxmi bai memorial school
+1	tit excellence
+1	vitap university
+1	g h raisoni university saikheda
+1	swift college
+1	south point degree college
+1	bharatiya vidya bhavans
+1	rawal institute of management
+1	agm rural college of engineering and technology
+1	sir m visveshwaraiya institute of technology
+1	tialk raj chadha institute of management and technology
+1	isb and m coe
+1	gyan bharati school
+1	mit vishwaprayag university
+1	vpkbiet
+1	eicher school
+1	the class of one global online school
+1	ipem group of institutions
+1	pcte
+1	laxam devram sonavane college
+1	narayana school newtown
+1	b p poddar institute of management and technology
+1	iit dharwad
+1	tilak raj chadha institute of mangement and technology timt ynr
+1	dseu
+1	dayanand model sr sec school
+1	mit adt
+1	pvgcoet
+1	chaitanya deemed to be university
+1	ld arts college

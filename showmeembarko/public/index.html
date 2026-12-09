@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Builder Map · Embarko Student Challenge</title>
+<meta name="description" content="A live 3D globe of every student in the Embarko Student Challenge. Spin it, dive into India, find your college and your name.">
+<meta property="og:title" content="Builder Map · Embarko Student Challenge">
+<meta property="og:description" content="A live 3D globe of every student in the Embarko Student Challenge. Spin it, dive into India, find your college and your name.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0c0b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="/style.css?v=15">
+<link rel="modulepreload" href="/vendor/three.module.min.js">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js", "three/addons/": "/vendor/" } }</script>
+</head>
+<body class="booting phase-globe">
+<div class="dots" aria-hidden="true"></div>
+
+<!-- home: the headline sits behind the globe, the globe floats over it -->
+<section class="hero" id="hero">
+  <h1>Builder <em>Map</em></h1>
+  <p>Every student in the Embarko Student Challenge, live on one globe.</p>
+</section>
+
+<canvas id="scene" aria-label="3D globe and map of every builder in the Embarko Student Challenge"></canvas>
+<div class="street" id="street" hidden aria-label="Street map of the district"></div>
+<div class="labels" id="glabels" aria-hidden="true"></div>
+<div class="labels" id="labels" aria-hidden="true"></div>
+
+<div class="bar"><span class="live"><i></i>LIVE</span><span><b id="bar-n">0</b> builders</span><span class="sep">·</span><span>closes in <b id="bar-cd">–</b></span></div>
+
+<header class="nav">
+  <button class="icon-btn" id="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></button>
+  <nav class="crumbs" id="crumbs" aria-label="Where you are"></nav>
+  <a class="btn-ink sm" id="join" target="_blank" rel="noopener">Join</a>
+</header>
+
+<div class="home-foot" id="gcta">
+  <div class="strip" id="stats">
+    <div data-k="registered"><b>0</b><span>Registered</span></div>
+    <div data-k="submitted"><b>0</b><span>Submitted</span></div>
+    <div data-k="posts"><b>0</b><span>Posts</span></div>
+    <div data-k="colleges"><b>0</b><span>Colleges</span></div>
+  </div>
+  <button class="btn-ink lg" id="dive">Dive into India <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  <p class="hint">Drag to spin · pinch or scroll to zoom · tap any country</p>
+</div>
+
+<aside class="panel" id="panel" hidden>
+  <button class="handle" id="handle" aria-label="Expand or collapse"><span></span></button>
+  <div class="p-top">
+    <div class="search" id="search" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search a college or your name" autocomplete="off" spellcheck="false" aria-label="Search colleges and builders">
+      <button class="s-cancel" id="s-cancel" type="button">Cancel</button>
+      <ul id="results" role="listbox" hidden></ul>
+    </div>
+    <div class="metric" id="legend" aria-label="What the colours show"></div>
+  </div>
+  <div class="panel-body" id="panel-body"></div>
+</aside>
+
+<button class="sheetpill" id="sheetpill" aria-label="Show the leaderboard"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg>Leaderboard</button>
+
+<div class="ctl" id="ctl" aria-label="Map controls">
+  <button data-z="in" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button data-z="out" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="recenter" aria-label="Recenter"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="m-sheet" id="m-sheet" role="dialog" aria-modal="true" aria-labelledby="m-name">
+    <div class="m-head"><div><div class="m-kicker">Builder card</div><b id="m-name"></b><small id="m-sub"></small></div><button class="icon-btn" id="m-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="m-av" id="m-av" aria-label="Pick your character"></div>
+    <div class="m-seg"><button data-fmt="post" aria-pressed="true">Post</button><button data-fmt="story" aria-pressed="false">Story</button></div>
+    <div class="m-img-wrap"><img id="m-img" alt="Builder card"></div>
+    <div class="m-actions">
+      <button class="btn-ink" id="m-share"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>Share</button>
+      <button class="btn-line" id="m-dl" aria-label="Download"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>
+      <button class="btn-line" id="m-copy" aria-label="Copy link"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<div class="tip" id="tip" hidden></div>
+<div class="toast" id="toast" hidden></div>
+<div class="loader" id="loader"><span></span></div>
+<footer class="foot">Community-built for #DeployWithEmbarko · not an official Embarko page</footer>
+
+<noscript><p class="noscript">The Builder Map needs JavaScript.</p></noscript>
+<script src="/vendor/gsap.min.js"></script>
+<script src="/vendor/maplibre-gl.js"></script>
+<script type="module" src="/app.js?v=15"></script>
+</body>
+</html>
